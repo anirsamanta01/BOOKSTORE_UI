@@ -1,0 +1,131 @@
+{
+  "type": "container",
+  "style": {
+    "flexDirection": "row",
+    "justifyContent": "space-between",
+    "backgroundColor": "#fff",
+    "padding": 20
+  },
+  "elements": [
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "icon",
+          "name": "home-outline",
+          "screen": "home",
+          "size": 24,
+          "color": "orange"
+        },
+        {
+          "type": "text",
+          "value": "Home",
+          "screen": "home",
+          "style": {
+            "fontSize": 12,
+            "color": "#333"
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "icon",
+          "name": "plus",
+          "screen": "create-posts",
+          "size": 24,
+          "color": "orange"
+        },
+        {
+          "type": "text",
+          "value": "Create Posts",
+          "screen": "create-posts",
+          "style": {
+            "fontSize": 12,
+            "color": "#333"
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "icon",
+          "name": "view-list-outline",
+          "screen": "myposts",
+          "size": 24,
+          "color": "orange"
+        },
+        {
+          "type": "text",
+          "value": "My Posts",
+          "screen": "myposts",
+          "style": {
+            "fontSize": 12,
+            "color": "#333"
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "icon",
+          "name": "account-outline",
+          "screen": "profile",
+          "size": 24,
+          "color": "orange"
+        },
+        {
+          "type": "text",
+          "value": "Profile",
+          "screen": "profile",
+          "style": {
+            "fontSize": 12,
+            "color": "#333"
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "icon",
+          "name": "logout",
+          "screen": "logout",
+          "size": 24,
+          "color": "orange"
+        },
+        {
+          "type": "text",
+          "value": "Logout",
+          "screen": "logout",
+          "style": {
+            "fontSize": 12,
+            "color": "#333"
+          }
+        }
+      ]
+    }
+  ]
+}

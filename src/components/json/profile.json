@@ -1,0 +1,289 @@
+{
+  "type": "container",
+  "style": {
+    "flex": 1,
+    "justifyContent": "center",
+    "padding": 20,
+    "backgroundColor": "#E6F3E6"
+  },
+  "elements": [
+    {
+      "type": "container",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "padding": 20,
+        "elevation": 2
+      },
+      "elements": [
+        {
+          "type": "container",
+          "style": {
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "image",
+              "src": "require('../../assets/images/pk.png')",
+              "style": {
+                "height": 130,
+                "width": 130,
+                "resizeMode": "contain",
+                "borderRadius": 100,
+                "elevation": 4
+              }
+            },
+            {
+              "type": "icon",
+              "icon": {
+                "name": "pencil-outline",
+                "size": 28,
+                "color": "#4CAF50"
+              },
+              "style": {
+                "position": "absolute",
+                "top": 100,
+                "paddingLeft": 120
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "**Currently You Can Only Update Your Name, Phone, Password",
+          "style": {
+            "fontSize": 12,
+            "color": "red",
+            "marginTop": 10,
+            "textAlign": "center"
+          }
+        },
+        {
+          "type": "container",
+          "style": {
+            "marginTop": 20,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Name:",
+              "style": {
+                "color": "#333",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "width": 80
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your name"
+              },
+              "name": "name",
+              "style": {
+                "width": 250,
+                "backgroundColor": "#E6F3E6",
+                "padding": 12,
+                "color": "#333",
+                "fontSize": 14,
+                "borderRadius": 5,
+                "elevation": 0.5,
+                "marginLeft": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "marginTop": 20,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Email:",
+              "style": {
+                "color": "#333",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "width": 80
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your email",
+                "editable": false
+              },
+              "name": "email",
+              "style": {
+                "width": 250,
+                "backgroundColor": "#E6F3E6",
+                "padding": 12,
+                "color": "#333",
+                "fontSize": 14,
+                "borderRadius": 5,
+                "elevation": 0.5,
+                "marginLeft": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "marginTop": 20,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Phone:",
+              "style": {
+                "color": "#333",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "width": 80
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your phone number"
+              },
+              "name": "phone",
+              "style": {
+                "width": 250,
+                "backgroundColor": "#E6F3E6",
+                "padding": 12,
+                "color": "#333",
+                "fontSize": 14,
+                "borderRadius": 5,
+                "elevation": 0.5,
+                "marginLeft": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "marginTop": 20,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Password:",
+              "style": {
+                "color": "#333",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "width": 80
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your password",
+                "secureTextEntry": true
+              },
+              "name": "password",
+              "style": {
+                "width": 250,
+                "backgroundColor": "#E6F3E6",
+                "padding": 12,
+                "color": "#333",
+                "fontSize": 14,
+                "borderRadius": 5,
+                "elevation": 0.5,
+                "marginLeft": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "marginTop": 20,
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Role:",
+              "style": {
+                "color": "#333",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "width": 80
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your role",
+                "editable": false
+              },
+              "name": "role",
+              "style": {
+                "width": 250,
+                "backgroundColor": "#E6F3E6",
+                "padding": 12,
+                "color": "#333",
+                "fontSize": 14,
+                "borderRadius": 5,
+                "elevation": 0.5,
+                "marginLeft": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "alignItems": "center"
+          },
+          "elements": [
+            {
+              "type": "container",
+              "style": {
+                "backgroundColor": "#4CAF50",
+                "padding": 12,
+                "marginTop": 30,
+                "borderRadius": 5,
+                "alignItems": "center",
+                "width": 250,
+                "justifyContent": "center"
+              },
+              "elements": [
+                {
+                  "type": "button",
+                  "label": "Update Profile",
+                  "style": {
+                    "color": "#fff",
+                    "fontSize": 16,
+                    "textAlign": "center",
+                    "fontWeight": "600"
+                  },
+                  "onClick": "handleUpdate"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

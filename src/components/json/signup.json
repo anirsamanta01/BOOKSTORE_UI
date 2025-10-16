@@ -1,0 +1,314 @@
+{
+  "type": "container",
+  "style": {
+    "flex": 1,
+    "justifyContent": "center",
+    "padding": 20,
+    "backgroundColor": "#E6F3E6"
+  },
+  "elements": [
+    {
+      "type": "container",
+      "style": {
+        "alignItems": "center"
+      },
+      "elements": [
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row"
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "BookWorm",
+              "style": {
+                "fontSize": 30,
+                "color": "#4CAF50",
+                "marginBottom": 10,
+                "fontFamily": "SpaceMono-Regular"
+              }
+            },
+            {
+              "type": "icon",
+              "icon": {
+                "name": "bee",
+                "size": 25,
+                "color": "#4CAF50"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Share your favourite reads",
+          "style": {
+            "fontSize": 16,
+            "color": "#466447ff",
+            "marginBottom": 20
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "padding": 20,
+        "borderRadius": 10,
+        "elevation": 3,
+        "marginTop": 15
+      },
+      "elements": [
+        {
+          "type": "text",
+          "label": "Username",
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "marginBottom": 5,
+            "color": "#333"
+          }
+        },
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row",
+            "alignItems": "center",
+            "backgroundColor": "#fff",
+            "paddingHorizontal": 15,
+            "paddingVertical": 5,
+            "borderWidth": 1,
+            "borderColor": "#c8e6c9",
+            "borderRadius": 8,
+            "marginBottom": 15
+          },
+          "elements": [
+            {
+              "type": "icon",
+              "icon": {
+                "name": "account-outline",
+                "size": 20,
+                "color": "#4CAF50"
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your username"
+              },
+              "name": "name",
+              "style": {
+                "flex": 1,
+                "marginLeft": 8,
+                "fontSize": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Email",
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "marginBottom": 5,
+            "color": "#333"
+          }
+        },
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row",
+            "alignItems": "center",
+            "backgroundColor": "#fff",
+            "paddingHorizontal": 15,
+            "paddingVertical": 5,
+            "borderWidth": 1,
+            "borderColor": "#c8e6c9",
+            "borderRadius": 8,
+            "marginBottom": 15
+          },
+          "elements": [
+            {
+              "type": "icon",
+              "icon": {
+                "name": "email-outline",
+                "size": 20,
+                "color": "#4CAF50"
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your email"
+              },
+              "name": "email",
+              "style": {
+                "flex": 1,
+                "marginLeft": 8,
+                "fontSize": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Phone",
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "marginBottom": 5,
+            "color": "#333"
+          }
+        },
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row",
+            "alignItems": "center",
+            "backgroundColor": "#fff",
+            "paddingHorizontal": 15,
+            "paddingVertical": 5,
+            "borderWidth": 1,
+            "borderColor": "#c8e6c9",
+            "borderRadius": 8,
+            "marginBottom": 15
+          },
+          "elements": [
+            {
+              "type": "icon",
+              "icon": {
+                "name": "phone-outline",
+                "size": 20,
+                "color": "#4CAF50"
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your phone number"
+              },
+              "name": "phone",
+              "style": {
+                "flex": 1,
+                "marginLeft": 8,
+                "fontSize": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "label": "Password",
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "marginBottom": 5,
+            "color": "#333"
+          }
+        },
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row",
+            "alignItems": "center",
+            "backgroundColor": "#fff",
+            "paddingHorizontal": 15,
+            "paddingVertical": 5,
+            "borderWidth": 1,
+            "borderColor": "#c8e6c9",
+            "borderRadius": 8,
+            "marginBottom": 15
+          },
+          "elements": [
+            {
+              "type": "icon",
+              "icon": {
+                "name": "lock-outline",
+                "size": 20,
+                "color": "#4CAF50"
+              }
+            },
+            {
+              "type": "textinput",
+              "props": {
+                "placeholder": "Enter your password",
+                "secureTextEntry": true
+              },
+              "name": "password",
+              "style": {
+                "flex": 1,
+                "marginLeft": 8,
+                "fontSize": 14
+              }
+            },
+            {
+              "type": "icon",
+              "icon": {
+                "Eye": {
+                  "showEye": "eye-outline",
+                  "hideEye": "eye-off-outline"
+                },
+                "size": 20,
+                "color": "#4CAF50"
+              },
+              "onClick": "Eye"
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "backgroundColor": "#4CAF50",
+            "padding": 15,
+            "marginTop": 20,
+            "borderRadius": 8
+          },
+          "elements": [
+            {
+              "type": "button",
+              "label": "Sign Up",
+              "style": {
+                "fontSize": 16,
+                "color": "#fff",
+                "fontWeight": "bold",
+                "textAlign": "center"
+              }
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "style": {
+            "flexDirection": "row",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "marginTop": 15,
+            "marginBottom": 15
+          },
+          "elements": [
+            {
+              "type": "text",
+              "label": "Already have an account?",
+              "style": {
+                "fontSize": 16,
+                "color": "#466447ff"
+              }
+            },
+            {
+              "type": "textButton",
+              "label": "Login",
+              "style": {
+                "fontSize": 16,
+                "color": "#6ec971ff",
+                "marginLeft": 8,
+                "fontWeight": "bold"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
